@@ -1,11 +1,11 @@
 package eus.ehu.presentation;
 
+import java.io.IOException;
+
 import javafx.application.Application;
 import javafx.fxml.FXMLLoader;
 import javafx.scene.Scene;
 import javafx.stage.Stage;
-
-import java.io.IOException;
 
 public class LoginWindow extends Application {
   @Override
@@ -14,6 +14,10 @@ public class LoginWindow extends Application {
     Scene scene = new Scene(fxmlLoader.load());
     stage.setTitle("Hello!");
     stage.setScene(scene);
+
+    //dark theme (after creating scene & before showing the stage)
+    scene.getStylesheets().add("https://raw.githubusercontent.com/antoniopelusi/JavaFX-Dark-Theme/main/style.css");
+    
     stage.show();
   }
 
