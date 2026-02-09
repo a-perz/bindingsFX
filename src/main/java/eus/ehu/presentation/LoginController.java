@@ -23,7 +23,6 @@ public class LoginController {
 
         //bind the roleLabel text property to the selected role value property
         roleLabel.textProperty().bind(roleCombo.valueProperty());
-
     }
 
 
